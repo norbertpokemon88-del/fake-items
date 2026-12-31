@@ -5,6 +5,17 @@
   "name": "Fake Stuff",
   "description": "Client-side fake blocks and items. Press O.",
   "environment": "client",
-  "entrypoints": { "client": ["fakestuff.FakeStuff"] },
-  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+  "entrypoints": {
+    "client": [
+      "fakestuff.FakeStuff"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "fakestuff.mixins.json"
+  ]
 }
